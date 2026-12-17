@@ -1,8 +1,9 @@
 {
  "entries": {
   "tg-1|scene-cfc|2026-12-25": {
-   "errors": 0,
+   "errors": 1,
    "first_open": null,
+   "last_error": "homepage: redirected to a different page",
    "problem_alerted": false,
    "showtimes": [],
    "status": "CLOSED",
@@ -11,8 +12,9 @@
    ]
   },
   "tg-1|scene-district5|2026-12-25": {
-   "errors": 0,
+   "errors": 1,
    "first_open": null,
+   "last_error": "homepage: redirected to a different page",
    "problem_alerted": false,
    "showtimes": [],
    "status": "CLOSED",
@@ -22,7 +24,7 @@
   }
  },
  "keepalive": "2026-12-04T10:15:22Z",
- "last_check": "2026-12-17T08:52:25+00:00",
+ "last_check": "2026-12-17T23:15:48+00:00",
  "last_heartbeat": "2026-12-17",
  "next_watch_no": 2,
  "telegram_offset": 203713843,
