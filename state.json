@@ -1,7 +1,7 @@
 {
  "entries": {
   "tg-1|scene-cfc|2026-12-25": {
-   "errors": 30,
+   "errors": 31,
    "first_open": null,
    "last_error": "homepage: redirected to a different page",
    "problem_alerted": true,
@@ -12,7 +12,7 @@
    ]
   },
   "tg-1|scene-district5|2026-12-25": {
-   "errors": 30,
+   "errors": 31,
    "first_open": null,
    "last_error": "homepage: redirected to a different page",
    "problem_alerted": true,
@@ -24,7 +24,7 @@
   }
  },
  "keepalive": "2026-12-04T10:15:22Z",
- "last_check": "2026-12-24T09:21:02+00:00",
+ "last_check": "2026-12-24T16:40:57+00:00",
  "last_heartbeat": "2026-12-24",
  "next_watch_no": 2,
  "telegram_offset": 203713843,
